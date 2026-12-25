@@ -46,9 +46,11 @@ The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-par
 
 ## Next to the other unrollings of this scroll
 
-Three other sets go through the whole scroll. The 28 published strips are the Vesuvius Challenge's own unrolling, here with the winding numbers they carry in their names.
+Three other sets are measured here. The 28 published strips are the Vesuvius Challenge's own unrolling of July 2026, here with the winding numbers they carry in their names.
 [sheetwalk](https://github.com/musicowololo-source/sheetwalk) by musicowololo-source, released on 24 December, finds 136 windings without any annotation, like this unrolling.
 [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan, released on 25 December, numbers the pieces of the public surface prediction and leaves out what it is not sure of.
+Two more go through most of the scroll and are not in the table yet: the Vesuvius Challenge's newer spiral fit (generation 19, September 2026, one mesh over windings 10 to 135)
+and [scrollturns](https://github.com/NikhilGogu/scrollturns) by NikhilGogu, released on 25 December. They are being measured and get their columns next.
 Nothing of the three went into this one. All four were measured by one program, each as it was published. You can run it yourself, on these sets or on your own: [compare/](compare/).
 
 | | this unrolling | sheetwalk | turncount | 28 published strips |

@@ -1,6 +1,6 @@
 # Compare sets of surfaces of PHerc. Paris. 4
 
-`compare.py` measures whole sets of meshes of this scroll, every set in the same way, and prints one table. With it you can repeat the comparison of this release with the other public sets, or put a set of your own beside them.
+`compare.py` measures whole sets of meshes of this scroll, every set in the same way, and prints one table. With it you can repeat the comparison of this release with three other public sets, or put a set of your own beside them.
 
 ## What it measures
 - **Reach:** the share of the papyrus of the scroll, and of the released 3D ink, that has a surface of the set within 38, 58, 77 and 115 um. It is counted on twelve planes across the scroll, at 9.6 um a voxel. Papyrus is grey value 82 or more (Otsu's threshold for this scan), ink is over 128.
