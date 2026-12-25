@@ -6,6 +6,12 @@ measured against the hand annotations of this scroll. Look at the spot in the sc
 
 **[Open the scroll in your browser](https://andreashad04.github.io/voluta-paris4/)** (nothing to install, works on a phone)
 
+https://github.com/user-attachments/assets/9c3a63df-5eec-4f9b-a1b3-417aac349814
+
+*From the closed scroll to the text in 68 seconds. Watch it in [full quality](https://andreashad04.github.io/voluta-paris4/film/) or
+download it [in 4K](https://github.com/AndreasHad04/voluta-paris4/releases/download/v1.0/paris4_film_4k.mp4). The scroll,
+the papyrus and the ink are the data of this release, only the light, the colours and the table are added.*
+
 [![The unrolled strip of PHerc. Paris. 4 with ink](figures/strip.jpg)](https://andreashad04.github.io/voluta-paris4/)
 
 *The whole strip in seven rows, 12.7 m from the outermost turn (top left) to the last columns and the blank papyrus after them (bottom right), with the numbers of the turns. Below, the framed piece at reading size. The dark strokes are the organisers' own 3D ink volume of this scroll, read where these sheets lie.*
