@@ -1,0 +1,31 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "PHercParis4_t040c",
+ "scale": [
+  0.015625,
+  0.015625
+ ],
+ "bbox": [
+  [
+   11611.0,
+   11997.5,
+   3826.60009765625
+  ],
+  [
+   22653.900390625,
+   25634.19921875,
+   52210.80078125
+  ]
+ ],
+ "area_cm2": 1.17,
+ "read_cm2": 0.87,
+ "over_holes_cm2": 0.17,
+ "steps_cm2": 0.12,
+ "guide_cm2": 0.0,
+ "scroll": "PHercParis4",
+ "volume": "20260411134726",
+ "voxel_um": 2.4,
+ "turn": 40,
+ "layer": "c"
+}
