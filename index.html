@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLUTA Paris 4, the Grand Prize scroll unrolled by computer</title>
+<meta name="description" content="A Herculaneum scroll unrolled by computer from its CT scan, first pass: 130 turns, a strip of 13 m, with ink. Not finished, sheets still jump in places.">
+<meta property="og:title" content="VOLUTA Paris 4, the Grand Prize scroll unrolled by computer">
+<meta property="og:description" content="130 turns of a closed Herculaneum scroll with ink, laid flat by computer. A first pass, not finished: sheets still jump in places. Zoom in, click for scan coordinates.">
+<meta property="og:image" content="https://andreashad04.github.io/voluta-paris4/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://andreashad04.github.io/voluta-paris4/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23c9b48a' stroke-width='5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c9b48a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header>
+  <h1>VOLUTA Paris 4</h1>
+  <p id="sub">first automatic pass, not finished</p>
+  <form id="tools" autocomplete="off">
+    <label title="How strongly the ink map is laid over the papyrus">Ink <input id="ink" type="range" min="0" max="100" value="85"></label>
+    <label><input id="scan" type="checkbox" checked> Papyrus</label>
+    <label title="What the 28 published strips cover"><input id="pub" type="checkbox"> Published<span class="wide">strips</span></label>
+    <label hidden title="Where the count of the sheets may be wrong"><input id="doubt" type="checkbox"> Doubtful<span class="wide">places</span></label>
+    <label><span class="wide">Go to</span><input id="goto" type="text" placeholder="turn, or z y x" size="13" enterkeyhint="go"></label>
+    <span id="step"><button type="button" id="prev" title="One turn further out (left arrow)">&larr;</button><button type="button" id="next" title="One turn further in (right arrow)">&rarr;</button></span>
+    <a class="also" href="unroll/" title="Roll the closed scroll open with a slider">Unroll</a>
+    <a id="film" href="film/" title="From the closed scroll to the text, 68 seconds">Film</a>
+    <button type="button" id="about-open">About</button>
+  </form>
+</header>
+<div id="view"></div>
+<div id="ruler"><i></i><span></span></div>
+<div id="card" hidden></div>
+<div id="note" role="status"></div>
+<div id="where"></div>
+<div id="strip"></div>
+<section id="about" hidden>
+  <div>
+    <button id="about-close" aria-label="Close">Close</button>
+    <h2>What you see</h2>
+    <p>PHerc. Paris. 4 is the scroll of the 2023 Grand Prize, still rolled up. A voluta is one turn of a rolled papyrus. This is its X-ray scan, unrolled by computer from the outside to the last columns. It is a first pass and not finished: papyrus is missing, and in places a turn jumps onto the next sheet. The outermost turn is on the left, the core on the right, so the text runs the way it was read. The strip is 12.7 m long and about 20 cm tall.</p>
+    <p>Every sheet was found and numbered automatically. Nobody traced a surface or marked a point by hand for it. The dark letters come from the organisers' own 3D ink volume of this scroll, read where our sheets lie. Nobody has edited them.</p>
+    <h2>Using it</h2>
+    <p>Scroll or pinch to zoom, drag to move, arrow keys go from turn to turn. Click anywhere for the place in the scan and a link to that exact view. Type a turn number or a scan coordinate (z y x, full resolution) to jump there.</p>
+    <p>Blue shows what the 28 published strips cover today. Orange shows where the count of the sheets is in doubt: there about 2 steps in 10 are wrong, elsewhere 2 in 100.</p>
+    <h2>How far to trust it</h2>
+    <p>Where people have marked this scroll by hand, 99.4 % of the points on one sheet share one number, and 96.9 % of the counted steps from sheet to sheet are right. None of these marks went into the count. So about one step in 32 is wrong, more where the sheets are crushed. 17 % of the papyrus is on none of the turns. Look at the spot in the scan before you build on it.</p>
+    <p>The strip starts at turn 12. Windings 1 to 11, the core, are not on it yet.</p>
+    <p id="links"><a href="https://github.com/AndreasHad04/voluta-paris4">Meshes, method and numbers on GitHub</a></p>
+    <p class="small">Scan and 3D ink: Vesuvius Challenge and EduceLab. Winding model v3: Vesuvius Challenge team. Zoom: OpenSeadragon.</p>
+  </div>
+</section>
+<script src="openseadragon.min.js"></script>
+<script src="viewer.js?v=2"></script>
+</body>
+</html>
