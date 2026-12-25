@@ -1,68 +1,71 @@
-# Compare sets of surfaces of PHerc. Paris. 4
+# Measure a set of surfaces of PHerc. Paris. 4
 
-`compare.py` measures whole sets of meshes of this scroll, every set in the same way, and prints one table. With it you can repeat the comparison of this release with three other public sets, or put a set of your own beside them.
+`compare.py` measures whole sets of meshes of this scroll and prints one table. With it you can check the numbers of this release, or see while you work what a change did to a set of your own.
 
 ## What it measures
 - **Reach:** the share of the papyrus of the scroll, and of the released 3D ink, that has a surface of the set within 38, 58, 77 and 115 um. It is counted on twelve planes across the scroll, at 9.6 um a voxel. Papyrus is grey value 82 or more (Otsu's threshold for this scan), ink is over 128.
 - **Drawn twice:** the share of the lines of a set on these planes that has another winding of the same set within 29 um, and the share that has another winding or another layer of its own winding within 48 um.
-- **Counted steps:** people numbered points from sheet to sheet along short rows, 1,919 steps from one sheet to the next. A step is right if the numbers of the set differ by one there too. A point belongs to the winding whose surface passes within 48 um. The same is asked once more within 77 um, the distance of the third reach row.
+- **Counted steps:** people numbered points from sheet to sheet along short rows, 1,919 steps from one sheet to the next. A step is right if the numbers of the set differ by one there too. A point belongs to the winding whose surface passes within 48 um. The same is asked once more within 77 um.
 - **Points on one sheet:** people marked 5,413 points in rows, every row on one sheet. A point is right if it has the number that most points of its row have.
-- A set that leaves out the hard places looks better on the places it covers. The fair rows are those on the places all sets cover.
+- **Parts:** a set may go through a part of the scroll only. After `--part NAME` everything is measured once more in the part that set covers.
+- **Winding numbers:** after `--numbers NAME` the numbers of all sets are compared with those of this one, wherever both have a surface within 48 um of each other. A set may start its count anywhere, so one shift is allowed for the whole scroll. The two lines `counted rows right end to end` take the short rows people counted across three sheets and more, and ask if the first and the last sheet are as many numbers apart as in the count by hand.
 
 ## What it cannot see
+- **Jumps from sheet to sheet.** A surface that changes its sheet still lies on papyrus, so its reach is as good as before, it even gets better. That is what went wrong in version 1.0 of this release: all rows looked fine and the surfaces jumped. Draw some places by lot and follow the line through the scan yourself, [below](#forty-pieces-drawn-by-lot) are mine.
 - A set that lies one sheet off everywhere has the same reach. The steps do not show it either, because they only compare neighbours.
-- Reach tells how much of the scroll a set covers and little about how exactly it lies. Moved by half the distance between two sheets (102 um, along x) our set still reaches 58.05 % instead of 60.18 % at 38 um and 94.78 % instead of 95.31 % at 115 um. The counted steps notice it: the moved set covers 835 of them instead of 1,778.
-- People counted where the sheets can be told apart. Where the scroll is crushed nobody has counted, and every set is worse there.
-- On the same places a difference of less than about 10 steps is chance, one of more than about 15 is not.
-- The annotations are made as input for the organisers' spiral fit, so they do not test a set that was fitted to them. The files of the published strips do not say whether they were.
+- Reach tells how much of the scroll a set covers and little about how exactly it lies. Moved by half the distance between two sheets (102 um, along x) version 1.0 still reached 58.05 % instead of 60.18 % at 38 um. The counted steps notice it: the moved set covered 835 of them instead of 1,778.
+- People counted where the sheets can be told apart. Where the scroll is crushed nobody has counted, and a set is worse there than the table says.
+- A set that leaves out the hard places looks better on the places it covers. A difference of less than about 10 steps is chance.
+- The marks were made as input for the team's spiral fit, so they do not test a set that was fitted to them.
+
+So the table helps to work on one set. It does not say which of two sets is the better one for you.
 
 ## Run it
-Python 3.11 or newer, 5 GB of memory, a few minutes with four processors (`--procs`). The strips are 11 GB, leave them out if that is too much.
+Python 3.11 or newer, 4 GB of memory, about a minute with four processors (`--procs`).
 ```sh
 pip install numpy scipy opencv-python tifffile     # opencv-python-headless on a machine without a screen
 B=https://vesuvius-challenge-open-data.s3.amazonaws.com
 for f in same_windings relative_windings; do curl --create-dirs -o annotations/$f.json $B/PHercParis4/representations/spiral/20260411134726-spiral-dataset-20261019084150/$f.json; done
-mkdir -p sheetwalk turncount
-curl -L https://github.com/musicowololo-source/sheetwalk/releases/download/scrolls-1.0.0/PHercParis4-windings.tar.xz | tar -xJf - -C sheetwalk
-(cd turncount && curl -O https://raw.githubusercontent.com/YKZidan/turncount/results/get.sh && sh get.sh PHercParis4-surfaces.zip && unzip -q PHercParis4-surfaces.zip)
-for s in $(curl -s "$B/?list-type=2&delimiter=/&prefix=PHercParis4/segments/202607011831" | grep -oE '[0-9]{14}-w[0-9]+-[0-9]+'); do for c in x y z; do
-  curl --create-dirs -o strips/$s/$c.tif $B/PHercParis4/segments/$s/mesh/${s%%-*}-on-20260411134726-2.4um.tifxyz/$c.tif; done; done
-python compare.py voluta=../turns voluta+second=../turns,../second_layers sheetwalk=sheetwalk turncount=turncount strips=strips --level2 sheetwalk turncount --annotations annotations
+python compare.py voluta=../turns voluta+second=../turns,../second_layers --annotations annotations --numbers voluta+second
 ```
-**Your own set:** tifxyz meshes, each in a folder of its own, in full resolution voxels of volume 20260411134726. The name of the folder ends in the winding, counted from the inside out (`w012`), or in a range if the mesh runs over many windings (`w010-027`). A winding begins at angle 0 round the centre line, on the side of growing x. Columns run along the papyrus and rows along the scroll, either way round. Name a set after `--level2` if it is stored in voxels of 9.6 um, as sheetwalk and turncount are (full resolution = 4 x + 1.5).
+**Your own set:** tifxyz meshes, each in a folder of its own, in full resolution voxels of volume 20260411134726. The name of the folder ends in the winding, counted from the inside out (`w012`), or in a range if the mesh runs over many windings (`w010-027`). A winding begins at angle 0 round the centre line, on the side of growing x. Columns run along the papyrus and rows along the scroll, either way round. A `turn.tif` beside `x.tif` with the number of turns at every node is used in place of the name. Name a set after `--level2` if it is stored in voxels of 9.6 um (full resolution = 4 x + 1.5).
+
+The other public sets of this scroll are linked in the [README](../README.md#other-sets-of-this-scroll). sheetwalk, turncount and generation 19 are stored in voxels of 9.6 um, scrollturns has a `turn.tif`.
 
 ## Result
 ```
-                                                            voluta     voluta+second         sheetwalk         turncount            strips
-meshes                                                         130               389               136             2,007                28
-area, cm2                                                   18,861            20,552            19,779            11,478            18,397
-% of the papyrus with a surface within  38 um                56.12             60.18             56.47             35.04             43.45
-% of the papyrus with a surface within  58 um                74.12             79.33             75.94             49.09             59.67
-% of the papyrus with a surface within  77 um                83.17             88.79             86.90             59.24             69.74
-% of the papyrus with a surface within 115 um                89.97             95.31             94.51             70.43             77.84
-% of the 3D ink with a surface within  38 um                 61.43             65.41             58.84             41.12             49.18
-% of the 3D ink with a surface within  58 um                 74.48             79.45             76.38             53.89             66.93
-% of the 3D ink with a surface within  77 um                 81.03             86.34             85.48             61.96             77.86
-% of the 3D ink with a surface within 115 um                 86.99             92.02             92.40             71.27             86.87
-% of the set with another winding within 29 um                1.01              1.66              6.14              1.57              4.68
-% of the set with any other layer within 48 um                3.30              4.82             13.05              2.66              8.06
-counted steps the set covers, of 1,919                       1,762             1,778             1,821             1,546             1,666
-  right                                            1,709 (96.99 %)   1,722 (96.85 %)   1,769 (97.14 %)   1,522 (98.45 %)   1,606 (96.40 %)
-  right, of 1,278 all sets cover                   1,251 (97.89 %)   1,251 (97.89 %)   1,254 (98.12 %)   1,265 (98.98 %)   1,243 (97.26 %)
-counted steps covered within 77 um                           1,849             1,863             1,866             1,599             1,810
-  right within 77 um                               1,784 (96.48 %)   1,794 (96.30 %)   1,803 (96.62 %)   1,555 (97.25 %)   1,718 (94.92 %)
-points on one sheet the set covers, of 5,413                 5,208             5,249             5,228             4,654             5,004
-  with one number                                  5,180 (99.46 %)   5,217 (99.39 %)   5,129 (98.11 %)   4,574 (98.28 %)   4,964 (99.20 %)
-  with one number, of 4,362 all sets cover         4,344 (99.59 %)   4,344 (99.59 %)   4,330 (99.27 %)   4,291 (98.37 %)   4,332 (99.31 %)
+                                                            voluta     voluta+second
+meshes                                                         133               397
+area, cm2                                                   17,848            19,460
+% of the papyrus with a surface within  38 um                53.74             57.93
+% of the papyrus with a surface within  58 um                71.52             77.16
+% of the papyrus with a surface within  77 um                80.44             86.85
+% of the papyrus with a surface within 115 um                87.15             93.88
+% of the 3D ink with a surface within  38 um                 59.18             63.27
+% of the 3D ink with a surface within  58 um                 71.92             77.29
+% of the 3D ink with a surface within  77 um                 78.32             84.34
+% of the 3D ink with a surface within 115 um                 84.22             90.53
+% of the set with another winding within 29 um                0.27              0.31
+% of the set with any other layer within 48 um                1.93              2.38
+counted steps the set covers, of 1,919                       1,739             1,756
+  right                                            1,690 (97.18 %)   1,704 (97.04 %)
+  right, of 1,739 all sets cover                   1,690 (97.18 %)   1,690 (97.18 %)
+counted steps covered within 77 um                           1,818             1,834
+  right within 77 um                               1,761 (96.86 %)   1,774 (96.73 %)
+points on one sheet the set covers, of 5,413                 5,160             5,198
+  with one number                                  5,121 (99.24 %)   5,157 (99.21 %)
+  with one number, of 5,160 all sets cover         5,121 (99.24 %)   5,121 (99.24 %)
 ```
-`voluta` is `turns/` alone, `voluta+second` has `second_layers/` as well. The strips count on from the first winding in their names. Area is that of the meshes in space, a little more than the flat area in `turns.csv`.
+Papyrus, ink and drawn twice are shares in percent. Version 1.1 reaches less papyrus than 1.0, because the jumps are cut out.
 
-## Twelve places by lot
-![Twelve places on a published strip, on sheetwalk and here](by_lot.jpg)
+## Forty pieces drawn by lot
+![40 pieces of the released surfaces, the scan pulled straight along each, clear faults circled in red, undecided places in yellow](by_lot_after.jpg)
 
-3.5 cm of papyrus each, always the mesh of the set that lies nearest. Winding, height and place were drawn by a random generator before anything was looked at (windings 20 to 60, where the letters can be read), and all twelve are shown. Dark grey is a surface in air, black is no surface. A turn of this set and of sheetwalk ends where the next one begins, a strip runs on, so black at the left or right edge is no fault.
+Every strip is one row of a released sheet, 1 cm long. The surface is the straight line in the middle, above and below it lie 36 voxels of 9.6 um of the scan on each side, in true proportions. The places are drawn by lot
+(every node has the same chance, seed 202) and all of them are shown. I followed the middle line from left to right and wrote down where it goes on on another sheet or cuts a fold short: 7 clear places on 38 cm, circled in red (4 jumps, 3 folds), and 7 I cannot decide, in yellow.
+[The same before the cut](by_lot_before.jpg) (seed 201): 16 clear places on 39 cm (14 and 2) and 7 I cannot decide. `by_lot_after.csv` and `by_lot_before.csv` have every strip with its place in the scan and what I wrote down, so you can look at the same places and decide yourself.
 
-They show the faults of all three. At turn 43 the winding of sheetwalk lies on another sheet, at turn 54 the strip does, and at turn 60 a corner of ours jumps (top right).
+To do the same with a set of your own, draw places by lot before you look at anything, cut the scan along the surface and follow the line. Two or three of my strips would already have shown what the table above does not.
 
 ## Files and licences
-`by_lot.jpg` is the picture above. `planes.npz` holds the twelve planes, one bit a voxel, and the centre line. `make_planes.py` makes it again from the public scan and 3D ink volume. Scan, ink volume, centre line and strips: Vesuvius Challenge, CC BY-NC 4.0 (`LICENSE.txt` in the bucket), so `planes.npz` is under it too. The hand annotations lie in the same bucket, but their README points to the [licence of the data server](https://dl.ash2txt.org/LICENSE.txt), which does not allow passing them on, so this folder has only their address. sheetwalk and turncount: surfaces CC BY-NC 4.0, code MIT, as their READMEs say. The two programs here: MIT.
+`planes.npz` holds the twelve planes, one bit a voxel, and the centre line. `make_planes.py` makes it again from the public scan and 3D ink volume. Scan, ink volume and centre line: Vesuvius Challenge, CC BY-NC 4.0 (`LICENSE.txt` in the bucket), so `planes.npz` is under it too. The hand annotations lie in the same bucket, but their README points to the [licence of the data server](https://dl.ash2txt.org/LICENSE.txt), which does not allow passing them on, so this folder has only their address. The two programs here: MIT.
