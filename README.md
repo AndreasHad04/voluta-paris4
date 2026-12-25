@@ -32,6 +32,10 @@ outermost turn to the last columns. No surface was traced, no seed was set and n
   winding 40 there. 57 of its 59 places with a counted winding land on the same number.
 - **Look up a published strip.** `published_strips.csv` lists the turns each of the 28 published strips lies on.
 
+[![The slider page, the last columns beside the roll](figures/unrolled.jpg)](https://andreashad04.github.io/voluta-paris4/unroll/)
+
+*The slider page with the last columns beside the roll. The papyrus is the scan and the letters are the ink volume, light, colour and table are added.*
+
 The meshes alone are in the [release](https://github.com/AndreasHad04/voluta-paris4/releases/latest) as one zip. All of it is about 1.6 GB: `git clone --depth 1 https://github.com/AndreasHad04/voluta-paris4`.
 
 ## Next to the other unrollings of this scroll
@@ -79,9 +83,9 @@ turncount has much less of the papyrus, but where it has a sheet its steps are r
 sheetwalk and this set were made from different ideas and fail in different places: where they agree, 98.2 % of the counted steps are right.
 This is no first look at Paris 4: 84 % of the surface here lies on papyrus that a published strip covers too (the switch "Published strips" on the page shows it in blue).
 
-![The same place on a published strip and here](figures/same_place.jpg)
+![The same place on a published strip, on sheetwalk and here](figures/same_place.jpg)
 
-*Three and a half centimetres of turn 35, on a published strip (left) and here (right). Same scan, same grey levels, same ink volume. The dark patches in the papyrus on the left are places where the surface runs through air.*
+*Three and a half centimetres of turn 35, on a published strip (left), on the winding of sheetwalk (middle) and here (right). Same scan, same grey levels, same ink volume, laid on by one program. Dark grey patches are places where a surface runs through air, black ones have no surface. This place was picked for its clear letters. [Twelve more were drawn by lot](compare/by_lot.jpg).*
 
 ![The scan at that place with the surfaces drawn in](figures/same_place_section.jpg)
 

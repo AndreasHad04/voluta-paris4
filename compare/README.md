@@ -57,5 +57,12 @@ points on one sheet the set covers, of 5,413                 5,208             5
 ```
 `voluta` is `turns/` alone, `voluta+second` has `second_layers/` as well. The strips count on from the first winding in their names. Area is that of the meshes in space, a little more than the flat area in `turns.csv`.
 
+## Twelve places by lot
+![Twelve places on a published strip, on sheetwalk and here](by_lot.jpg)
+
+3.5 cm of papyrus each, always the mesh of the set that lies nearest. Winding, height and place were drawn by a random generator before anything was looked at (windings 20 to 60, where the letters can be read), and all twelve are shown. Dark grey is a surface in air, black is no surface. A turn of this set and of sheetwalk ends where the next one begins, a strip runs on, so black at the left or right edge is no fault.
+
+They show the faults of all three. At turn 43 the winding of sheetwalk lies on another sheet, at turn 54 the strip does, and at turn 60 a corner of ours jumps (top right).
+
 ## Files and licences
-`planes.npz` holds the twelve planes, one bit a voxel, and the centre line. `make_planes.py` makes it again from the public scan and 3D ink volume. Scan, ink volume, centre line and strips: Vesuvius Challenge, CC BY-NC 4.0 (`LICENSE.txt` in the bucket), so `planes.npz` is under it too. The hand annotations lie in the same bucket, but their README points to the [licence of the data server](https://dl.ash2txt.org/LICENSE.txt), which does not allow passing them on, so this folder has only their address. sheetwalk and turncount: surfaces CC BY-NC 4.0, code MIT, as their READMEs say. The two programs here: MIT.
+`by_lot.jpg` is the picture above. `planes.npz` holds the twelve planes, one bit a voxel, and the centre line. `make_planes.py` makes it again from the public scan and 3D ink volume. Scan, ink volume, centre line and strips: Vesuvius Challenge, CC BY-NC 4.0 (`LICENSE.txt` in the bucket), so `planes.npz` is under it too. The hand annotations lie in the same bucket, but their README points to the [licence of the data server](https://dl.ash2txt.org/LICENSE.txt), which does not allow passing them on, so this folder has only their address. sheetwalk and turncount: surfaces CC BY-NC 4.0, code MIT, as their READMEs say. The two programs here: MIT.
