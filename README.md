@@ -201,3 +201,5 @@ They are made in different ways, so where two of them agree a number is worth mo
 Scripts: MIT. Meshes, ink maps and pictures: CC BY-NC 4.0, because they come from the scans of the Vesuvius Challenge.
 Scan, 3D ink volume, centre line, published strips and hand annotations: Vesuvius Challenge and EduceLab. Winding surface model v3: Sean
 Johnson and the Vesuvius Challenge team. Fibre test: Abd Elilah Tauil. The page uses OpenSeadragon.
+
+This work was supported by computing time awarded on the Aphroditi infrastructure of the High Performance Computing and AI Facility of The Cyprus Institute under project ID p423.
