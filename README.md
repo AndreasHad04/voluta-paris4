@@ -5,6 +5,11 @@ second layers beside them count too). In places a turn still jumps onto the neig
 found 7 such places and 7 more that I cannot decide. The numbers of the turns
 could be tested against counts by hand from winding 10 to 63, further out they are only computed. Look at the spot in the scan before you build on it.
 
+**The foot of the scroll is on the wrong sheets (found on 27 December).** Below plane 23,000, that's the lowest 5 cm, a turn doesn't go on as the same sheet. On turns 12 to 37 the
+part below sits three turns too high, so the foot of turn 24 belongs to turn 21. Further out it's off by more, and there sheets are missing too. Between 23,000 and 28,000 about a quarter of
+the surface on these turns is off by one, on turns 69 and up more than half. The lowest part was counted on its own and joined through a crushed band, and that joint slipped. The surfaces still lie on papyrus, only the numbers and
+what hangs together over the band are wrong. If you use the turns, cut them at plane 23,000 (28,000 to be safe, 29,000 from turn 69 on). The next version ends there.
+
 [![The unrolled strip of PHerc. Paris. 4 with ink](figures/strip.jpg)](https://andreashad04.github.io/voluta-paris4/)
 
 *The whole strip in seven rows, 13.1 m from the outermost turn (top left) to the last columns and the blank papyrus after them (bottom right), with the numbers of the turns. Below, the framed piece at reading size. The dark strokes are the organisers' own 3D ink volume of this scroll, read where these sheets lie. That is what a model sees and no reading. Black is where there is no surface. On turns 96 to 98, for example, large parts show only specks where letters should be, and I do not know yet if the surface lies off the written face there or if the ink volume shows nothing.*
