@@ -160,7 +160,7 @@
     const i = Math.min(Math.round((r - t.y) / P.rows), t.nr - 1) * t.nc + Math.min(Math.round((col - t.x) / t.kc), t.nc - 1); if (t.q[0][i] === -32768) return null
     const g = k => { const c0 = (col - t.x) / t.kc, r0 = (r - t.y) / P.rows, j = Math.min(Math.floor(c0), t.nc - 2), s = Math.min(Math.floor(r0), t.nr - 2), f = lim(c0 - j, 0, 1), h = lim(r0 - s, 0, 1), v = (a, b) => t.q[k][a * t.nc + b]; const z = [v(s, j), v(s, j + 1), v(s + 1, j), v(s + 1, j + 1)]; return (z.some(e => e === -32768) ? t.q[k][i] : (z[0] * (1 - f) + z[1] * f) * (1 - h) + (z[2] * (1 - f) + z[3] * f) * h) * P.scale[k] / P.cm }
     const z = g(2), A = P.axis; let k = A.findIndex(p => p[0] > z); k = lim(k < 0 ? A.length - 1 : k, 1, A.length - 1); const f = lim((z - A[k - 1][0]) / (A[k][0] - A[k - 1][0]), 0, 1)
-    return { turn: t.t, z: Math.round(z), y: Math.round(g(1) + A[k - 1][1] * (1 - f) + A[k][1] * f), x: Math.round(g(0) + A[k - 1][2] * (1 - f) + A[k][2] * f) }
+    return { turn: t.t, z: Math.round(P.flip ? P.flip[0] - z : z), y: Math.round(P.flip ? P.flip[1] - g(1) - A[k - 1][1] * (1 - f) - A[k][1] * f : g(1) + A[k - 1][1] * (1 - f) + A[k][1] * f), x: Math.round(g(0) + A[k - 1][2] * (1 - f) + A[k][2] * f) }
   }
   const card = (e, m) => { const k = $('card'); if (!m) { k.hidden = true; return } k.hidden = false; k.querySelector('b').textContent = `Turn ${m.turn}`; k.querySelector('span').textContent = `z ${m.z}  y ${m.y}  x ${m.x}`; k.querySelector('a').href = `${P.page || '../'}#z=${m.z}&y=${m.y}&x=${m.x}&zoom=60&ink=85&turn=${m.turn}`; k.style.left = lim(e.clientX + 12, 8, innerWidth - 236) + 'px'; k.style.top = lim(e.clientY - 24, 60, innerHeight - 190) + 'px' }
 
