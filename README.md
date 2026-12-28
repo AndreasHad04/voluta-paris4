@@ -6,9 +6,9 @@ The end of the text, column −38 at the top left, −1 at the bottom right. Lig
 
 **[Leaf through the columns](https://andreashad04.github.io/voluta-paris4/columns/)**, **[walk along the whole strip](https://andreashad04.github.io/voluta-paris4/)** or [roll it open](https://andreashad04.github.io/voluta-paris4/unroll/) in your browser.
 
-PHerc. Paris 4 is Scroll 1, and it's still closed. This is a first pass of my program over the public 2.4 µm scan: 133 turns, 13.1 m side by side. In the upper part of the scroll they have 10,051 cm² (9,864 when I only count full squares), and about 12% of the papyrus there isn't on any turn (none within 77 µm, by a stricter limit of 50 µm it's 27%). It starts at turn 12, what lies further in will follow later.
+PHerc. Paris 4 is Scroll 1, still closed. This is a first pass of my program over the public 2.4 µm scan: 133 turns, 13.1 m side by side. In the upper part of the scroll they have 10,051 cm² (9,864 when I only count full squares), and about 12% of the papyrus there isn't on any turn (none within 77 µm, by a stricter limit of 50 µm it's 27%). It starts at turn 12, what lies further in will follow later.
 
-**The lower part doesn't work yet, so I cut it off.** Between planes 20,000 and 42,000 there are crushed bands, and below them my turns go on as other sheets. That was so in 1.0 and 1.1 too, I only found it on 27 December. What I cut off is in `PHercParis4_lower_part.zip` (9,242 cm²), as surfaces without a number.
+**The lower part doesn't work yet, so I cut it off.** Between planes 20,000 and 42,000 there are crushed bands, and below them my turns go on as other sheets. That was so in 1.0 and 1.1 too. What I cut off is in `PHercParis4_lower_part.zip` (9,242 cm²), as surfaces without a number.
 
 | turns | cut at plane | what was wrong below |
 |---|---|---|
@@ -17,9 +17,9 @@ PHerc. Paris 4 is Scroll 1, and it's still closed. This is a first pass of my pr
 | 69 to 85 | 29,000 | 1 or 2 too low, further down more |
 | 86 to 144 | 41,000 | 1 or 2 too low, below 23,000 it's 8 to 17 |
 
-**Where I know that a turn number may be wrong, it's marked.** That's 42% of the area, mostly on turns 41 to 110. Tick "Doubtful places" on the web page and it's orange, in the files it's 4 in `mark.tif`. Most of it is right all the same: the team has counted steps from sheet to sheet by hand, and 265 of 303 are right in there, everywhere else 1,278 of 1,282 up to turn 85, and 90 of 95 on the turns further out. I drew the biggest marked areas ([zones.csv](zones.csv)) after I had seen these steps, so the last number looks a bit better than it is.
+**Where I know that a turn number may be wrong, it's marked.** That's 42% of the area, mostly on turns 41 to 110. Tick "Doubtful places" on the web page and it's orange, in the files it's 4 in `mark.tif`. Most of it is right all the same: the team has counted steps from sheet to sheet by hand, and 265 of 303 are right in there, everywhere else 1,278 of 1,282 up to turn 85, and 90 of 95 on the turns further out. I drew the biggest marked areas ([zones.csv](zones.csv)) after I had seen these steps, so the last number flatters a little.
 
-**In crushed places some papyrus is still folded away.** It's 544 cm² in all, at one place more than 10 mm deep. The larger creases are violet lines on the page and rows in [creases.csv](creases.csv). Take `second_layers/` too when you look for papyrus, 72% of it fills a hole in its own turn.
+**In crushed places some papyrus is still folded away.** It's 544 cm², at one place more than 10 mm deep. The larger creases are violet lines on the page and rows in [creases.csv](creases.csv). Take `second_layers/` too when you look for papyrus, 72% of it fills a hole in its own turn.
 
 [![The whole strip in ten rows](figures/strip_rows.jpg)](https://andreashad04.github.io/voluta-paris4/)
 
