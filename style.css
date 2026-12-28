@@ -33,6 +33,8 @@ button:hover, #film:hover, .also:hover { border-color: var(--dim); }
 #card div { margin: 3px 0; color: var(--dim); }
 #card button { margin: 6px 6px 0 0; }
 .turn { color: var(--dim); font: 13px Georgia, serif; padding: 0 0 3px 2px; pointer-events: none; }
+.col { border-left: 1px solid rgb(29 143 232 / .55); pointer-events: none; }
+.col span { position: absolute; left: 4px; bottom: 6px; padding: 1px 5px; font: 12px Georgia, serif; color: #cfe7fb; background: rgb(0 0 0 / .6); white-space: nowrap; }
 .pin { width: 24px; height: 24px; margin: -12px 0 0 -12px; border: 3px solid #1d8fe8; border-radius: 50%; box-shadow: 0 0 0 1px #000; pointer-events: none; }
 #about { position: absolute; inset: 0; background: rgba(0, 0, 0, .72); overflow: auto; }
 #about[hidden], #card[hidden], #tools label[hidden] { display: none; }
@@ -57,6 +59,7 @@ a { color: var(--blue); }
   #about-open { position: absolute; right: 10px; top: 8px; }
   #film { position: absolute; right: 78px; top: 8px; }
   .also { position: absolute; right: 134px; top: 8px; }
+  #pages { right: 202px; }
   #step, #where { display: none; }
   #view { inset: 88px 0 48px 0; }
   #strip { height: 48px; }
@@ -64,16 +67,40 @@ a { color: var(--blue); }
   #card { left: 8px; right: 8px; bottom: 58px; max-width: none; }
 }
 @media (max-width: 480px) {
-  #tools { gap: 6px 7px; font-size: 12.5px; flex-wrap: nowrap; }
-  #tools input[type=range] { width: 40px; }
-  #tools input[type=text] { width: 48px; padding: 3px 4px; }
+  #tools { gap: 6px 7px; font-size: 12.5px; }
+  #tools input[type=range] { width: 52px; }
+  #tools input[type=text] { width: 110px; padding: 3px 4px; }
+  #about-open, #film, .also { font-size: 13px; padding: 4px 8px; }
+  #about-open { right: 8px; }
+  #film { right: 64px; }
+  .also { right: 109px; }
+  #pages { right: 167px; }
 }
 @media (min-width: 801px) and (max-width: 1480px) {
   header { height: 88px; flex-wrap: wrap; gap: 0 16px; align-content: center; }
-  header p { display: block; flex: 1; padding-right: 215px; }
+  header p { display: block; flex: 1; padding-right: 285px; }
   #tools { width: 100%; margin: 5px 0 0; gap: 7px 15px; }
   #about-open { position: absolute; right: 14px; top: 9px; }
   #film { position: absolute; right: 84px; top: 9px; }
   .also { position: absolute; right: 143px; top: 9px; }
+  #pages { right: 213px; }
   #view { inset: 88px 0 74px 0; }
 }
+@media (max-width: 600px) {
+  body:not(.pages) header { height: 116px; }
+  body:not(.pages) #tools { flex-wrap: wrap; gap: 6px 11px; }
+  body:not(.pages) #view { inset: 116px 0 48px 0; }
+}
+@media (min-width: 801px) and (max-width: 960px) {
+  body:not(.pages) .wide { display: none; }
+}
+.band { padding: 1px 6px; font: 12px Georgia, serif; color: #d9c9a3; white-space: nowrap; pointer-events: none; }
+#key { position: absolute; left: 18px; top: 60px; padding: 4px 11px; border-radius: 5px; background: rgba(20, 18, 15, .88); font-size: 13px; pointer-events: none; }
+#key[hidden] { display: none; }
+#key i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin: 0 5px 0 9px; }
+#key i:first-child { margin-left: 0; }
+#key .o { background: #ff6e14; }
+#key .r { background: #eb1e3c; }
+#key .v { background: #aa46ff; }
+@media (max-width: 800px) { #key { top: 96px; } }
+@media (max-width: 480px) { #key { left: 8px; right: 8px; font-size: 12px; } }
