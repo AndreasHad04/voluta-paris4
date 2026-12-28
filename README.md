@@ -154,6 +154,8 @@ come out wrong. The numbers here are higher than the names of the published stri
 
 - **Roll it open yourself.** On [this page](https://andreashad04.github.io/voluta-paris4/unroll/) a slider opens the closed scroll, turn by
   turn. Look at it from any side, click the open part and go from there to the letters.
+  Until 28 December 2026 this page gave places with z and y counted from the other end. If you noted a place there, take z = 80,000 - z
+  and y = 50,000 - y. The strip page, the meshes and the tables were right.
 - **Look around.** The [page](https://andreashad04.github.io/voluta-paris4/) goes from the whole strip down to single letters. Turn the ink
   on and off, see in blue what the published strips cover, click a letter to get its place in the scan and a link to that exact
   view, or type a scan coordinate and land on the sheet there.
