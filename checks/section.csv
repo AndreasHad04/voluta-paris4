@@ -1,0 +1,3 @@
+part,turn,plane,y_left,x_left,y_right,x_right,length_mm,picked
+A,126,48749,24319,22171,17718,29389,24,at random
+B,102,53893,14254,25043,12450,22248,8,a known fault

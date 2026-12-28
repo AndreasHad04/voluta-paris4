@@ -1,32 +1,33 @@
 {
  "format": "tifxyz",
  "type": "seg",
- "uuid": "PHercParis4_t113c",
+ "uuid": "a1a0ca06-de62-5fb7-a689-6dbb403378eb",
+ "name": "PHercParis4_t113c",
  "scale": [
   0.015625,
   0.015625
  ],
  "bbox": [
   [
-   7316.10009765625,
-   6831.10009765625,
-   7849.2001953125
+   7316.125,
+   6831.125,
+   41000.375
   ],
   [
-   29650.19921875,
-   28592.80078125,
-   68707.3984375
+   24431.25,
+   27404.125,
+   68707.375
   ]
  ],
- "area_cm2": 3.84,
- "read_cm2": 2.61,
- "over_holes_cm2": 0.54,
- "steps_cm2": 0.2,
+ "area_cm2": 0.58,
+ "read_cm2": 0.43,
+ "over_holes_cm2": 0.07,
+ "steps_cm2": 0.03,
  "guide_cm2": 0.0,
  "scroll": "PHercParis4",
  "volume": "20260411134726",
  "voxel_um": 2.4,
  "turn": 113,
  "layer": "c",
- "in_doubt_cm2": 0.49
+ "in_doubt_cm2": 0.05
 }

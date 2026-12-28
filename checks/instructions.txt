@@ -1,0 +1,9 @@
+windows.jpg is one sheet of small numbered windows. Each window shows a piece of flattened papyrus, 48 mm wide and 100 mm high. Dark is ink that a model found, light is papyrus, middle grey is where no papyrus is.
+
+Writing on such a roll stands in columns. A column is several centimetres wide, its lines all start at the same height line on the left, one below the other, and between two columns a band of about 2 cm stays free of writing.
+
+A short tick above each window marks its middle. For every window answer one question: does a column BEGIN at the tick? That means the lines start at or just right of the middle all down the window, and the band left of it is free or clearly emptier. Answer 1 when it does. Answer 0 when it does not, for instance when the tick stands inside the writing or in the middle of a free band.
+
+Look at the whole height of a window, not at one line. The ink is faint and patchy in places and the papyrus is torn: answer all the same, every window gets 0 or 1, and a sureness from 1 (a guess) to 3 (sure). The windows are in random order and nobody expects a certain number of ones.
+
+Write one line for each window: number, 0 or 1, sureness. Write it once, right after you have looked, and never change it later.

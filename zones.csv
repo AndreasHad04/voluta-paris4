@@ -1,0 +1,7 @@
+first_turn,last_turn,first_plane,last_plane,counted_steps,of_them_right,why
+12,68,23000,28000,2,2,right above the cut
+69,90,29000,44000,35,31,right above the cut
+41,110,41000,47500,193,163,one counted step in six is wrong
+41,55,47500,52000,45,41,one counted step in eleven is wrong
+41,144,68000,,1,1,one hand traced fibre in nine leaves its number
+,,,,1430,1418,everywhere else on the turns
