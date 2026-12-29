@@ -61,7 +61,7 @@ The archives are on the [release page](https://github.com/AndreasHad04/voluta-pa
 ## Faults
 
 - On 24 pieces of 1 cm above the cut, picked at random and checked along the scan (23 cm), there are 5 faults and 2 places that the scan doesn't decide. So there's one every 5 cm or so, it could be one every 2 cm or one every 14.
-- Where one turn goes over into the next, the two ends don't always lie on the same sheet. On the column pages that's 26 of 559 cm of these joints (where I bridged a gap between them it isn't measured), and for 33 cm I can't tell. They're red on the web page.
+- Where one turn goes over into the next, the two ends don't always lie on the same sheet. On the column pages that's 26 of 559 cm of these joints (where I bridged a gap between them it isn't measured), and for 33 cm I can't tell. They're red on the web page. Further in, on turns 20 to 110 below plane 62,400, the two ends lie a sheet apart at 32% of the places I could test. There a number holds on one side of the scroll and not all the way round.
 - What I know of is in [known_places.csv](known_places.csv) and [joints.csv](joints.csv).
 
 ## More
