@@ -10,7 +10,7 @@ computer counts all sheets of the scroll at once, without a traced wrap or a see
 in many places, so here one can see where that breaks.
 
 Version 1.1 came out of a hint. Sean Johnson found places in my [sheet labels](https://github.com/AndreasHad04/kollema) where a surface jumps from one sheet to the
-next. So I searched this set for such places too, found them, and cut out what my program can see.
+next. So I searched this set for such places too, found them, and cut out what I could find.
 
 ## What I tried
 

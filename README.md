@@ -6,7 +6,7 @@ The end of the text, column −38 at the top left, −1 at the bottom right. Lig
 
 **[Leaf through the columns](https://andreashad04.github.io/voluta-paris4/columns/)**, **[walk along the whole strip](https://andreashad04.github.io/voluta-paris4/)** or [roll it open](https://andreashad04.github.io/voluta-paris4/unroll/) in your browser.
 
-PHerc. Paris 4 is Scroll 1, still closed. This is a first pass of my program over the public 2.4 µm scan: 133 turns, 13.1 m side by side. In the upper part of the scroll they have 10,051 cm² (9,864 when I only count full squares), and about 12% of the papyrus there isn't on any turn (none within 77 µm, by a stricter limit of 50 µm it's 27%). It starts at turn 12, what lies further in will follow later.
+PHerc. Paris 4 is Scroll 1, still closed. This is my first pass over the public 2.4 µm scan: 133 turns, 13.1 m side by side. In the upper part of the scroll they have 10,051 cm² (9,864 when I only count full squares), and about 12% of the papyrus there isn't on any turn (none within 77 µm, by a stricter limit of 50 µm it's 27%). It starts at turn 12, what lies further in will follow later.
 
 **The lower part doesn't work yet, so I cut it off.** Between planes 20,000 and 42,000 there are crushed bands, and below them my turns go on as other sheets. That was so in 1.0 and 1.1 too. What I cut off is in `PHercParis4_lower_part.zip` (9,242 cm²), as surfaces without a number.
 
