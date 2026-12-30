@@ -74,7 +74,7 @@ from a torn end over to the next piece.*
 - **How good the marks are.** On the turns 1,680 of the steps that the team has counted by hand have both sheets above the cut (a second program counts these, it wants a full square of the mesh at both places, so it's 16 fewer than in the table below). Where one of the two places is marked 4, 265 of 303 are right (87 %), everywhere else 1,368 of 1,377 (99.3 %). That's 1,278 of 1,282 up to turn 85, and 90 of 95 on turns 86 to 144, where people have counted far less. Four of those five lie in one plane near 62,680. So most
   marked places are right too, and a mark says: count again here. I drew the areas of `zones.csv` after I had seen these steps, so the 99.3 % looks a bit better than it would on new ones. The nine wrong steps without a mark are in `known_places.csv`.
 - **The core.** The strip starts at winding 12. What lies further in is not part of this release and will follow later.
-- **Ink.** It also marks some fibres and cracks, and no papyrologist has looked at it on these surfaces.
+- **Ink.** It also marks some fibres and cracks.
 
 ## How I measured
 
