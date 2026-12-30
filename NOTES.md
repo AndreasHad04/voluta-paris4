@@ -1,6 +1,6 @@
 # Notes on VOLUTA Paris 4: what I tried, what came out and how I measured
 
-These notes belong to the first pass in the [README](README.md). The turns haven't changed since version 1.1, so what is said about them below was measured there. Version 1.2 adds the columns and a strip on which the turns meet wherever both ends are there, and that part was measured on 1.2. The lower part of the turns was on the wrong sheets, so 1.2 cuts it off, that's in [The lower part of the scroll](#the-lower-part-of-the-scroll). Areas and shares from before that count the whole turns.
+These notes belong to the [README](README.md). The turns haven't changed since version 1.1, so what is said about them below was measured there. Version 1.2 adds the columns and a strip on which the turns meet wherever both ends are there, and that part was measured on 1.2. The lower part of the turns was on the wrong sheets, so 1.2 cuts it off, that's in [The lower part of the scroll](#the-lower-part-of-the-scroll). Areas and shares from before that count the whole turns.
 
 ## Why
 
