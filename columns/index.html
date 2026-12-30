@@ -9,8 +9,20 @@
 <meta property="og:description" content="Each column of writing laid flat as one page, with the ink over the papyrus.">
 <meta property="og:image" content="https://andreashad04.github.io/voluta-paris4/columns/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../style.css?v=17b">
-<link rel="stylesheet" href="columns.css?v=18d">
+<script>
+// when the style or the programs don't come over a bad line the page is asked for again, four times
+let missing = false
+function lost() {
+  if (missing) return
+  missing = true
+  const n = +(sessionStorage.lost || 0)
+  sessionStorage.lost = n + 1
+  if (n < 4) setTimeout(() => location.reload(), 500 * 2 ** n)
+}
+addEventListener('load', () => missing || sessionStorage.removeItem('lost'))
+</script>
+<link rel="stylesheet" href="../style.css?v=17b" onerror="lost()">
+<link rel="stylesheet" href="columns.css?v=18d" onerror="lost()">
 </head>
 <body class="pages">
 <header>
@@ -44,7 +56,8 @@
     <p class="small">Scan and 3D ink: Vesuvius Challenge and EduceLab. KALAMOS L started from Studio by Priyank Aranke. Edition: Cronache Ercolanesi 54, 2024. Zoom: OpenSeadragon.</p>
   </div>
 </section>
-<script src="../openseadragon.min.js"></script>
-<script src="columns.js?v=18c"></script>
+<script src="../openseadragon.min.js" onerror="lost()"></script>
+<script src="../again.js?v=9f3d45" onerror="lost()"></script>
+<script src="columns.js?v=18c" onerror="lost()"></script>
 </body>
 </html>
