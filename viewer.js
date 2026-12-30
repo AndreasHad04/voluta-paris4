@@ -462,7 +462,7 @@
   $('about-open').onclick = () => { $('about').hidden = false }
   $('about-close').onclick = () => { $('about').hidden = true }
   $('about').onclick = e => { if (e.target === $('about')) $('about').hidden = true }
-  $('sub').textContent = `first pass, not finished: ${turns.length} turns`
+  $('sub').textContent = `not finished: ${turns.length} turns`
 
   const h = new URLSearchParams(location.hash.slice(1))
   if (h.has('ink')) { $('ink').value = h.get('ink'); layers() }
