@@ -14,7 +14,7 @@
 - **Jumps from sheet to sheet.** A surface that changes its sheet still lies on papyrus, so its reach is as good as before, it even gets better. That is what went wrong in version 1.0 of this release: all rows looked fine and the surfaces jumped. Draw some places at random and follow the line through the scan yourself, the ones for this set are [below](#forty-random-pieces).
 - A set that lies one sheet off everywhere has the same reach. The steps do not show it either, because they only compare neighbours.
 - Reach tells how much of the scroll a set covers and little about how exactly it lies. Moved by 102 um along x version 1.0 still reached 58.05 % instead of 60.18 % at 38 um. The counted steps notice it: the moved set covered 835 of them instead of 1,778.
-- People counted where the sheets can be told apart. Where the scroll is crushed nobody has counted, and a set is worse there than the table says.
+- People counted where the sheets can be told apart. Where the scroll is crushed there are no counts, and a set is worse there than the table says.
 - A set that leaves out the hard places looks better on the places it covers. A difference of less than about 10 steps is chance.
 - The marks were made as input for the team's spiral fit, so they do not test a set that was fitted to them.
 

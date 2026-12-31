@@ -4,9 +4,9 @@ These notes belong to the [README](README.md). The turns haven't changed since v
 
 ## Why
 
-PHerc. Paris. 4 is the scroll of the 2023 Grand Prize, and it is still rolled up. A voluta is one turn of a rolled papyrus. Sheets are usually traced
-by hand or from a hand set seed, piece by piece. After [PHerc. 139](https://github.com/AndreasHad04/pherc139-unrolled) I wanted to try the same thing here: a
-computer counts all sheets of the scroll at once, without a traced wrap or a seed. Only the centre line of the scroll, which goes into the count, was set by hand, by the Vesuvius Challenge. The team has marked this scroll by hand
+PHerc. Paris. 4 is the scroll of the 2023 Grand Prize, and it is still rolled up. A voluta is one turn of a rolled papyrus. After
+[PHerc. 139](https://github.com/AndreasHad04/pherc139-unrolled) I wanted to try the same thing here:
+all sheets of the scroll are counted at once. The centre line of the scroll, which goes into the count, is by the Vesuvius Challenge. The team has marked this scroll by hand
 in many places, so here one can see where that breaks.
 
 Version 1.1 came out of a hint. Sean Johnson found places in my [sheet labels](https://github.com/AndreasHad04/kollema) where a surface jumps from one sheet to the
@@ -69,7 +69,7 @@ from a torn end over to the next piece.*
   ([more on that](#no-number-is-proven-beyond-winding-63)).
 - **Marks.** `mark.tif` in every mesh folder says for every node what stands behind it. On the turns above the cut 56 % of the area was read on papyrus and nothing speaks against its number (1), 1 % bridges a hole in the count between two neighbours (2),
   1 % is stretched more than 1.5 times (3), and on 42 % the number may be wrong (4). That is 15 % on turns 12 to 40, 47 % on 41 to 68, 67 % on 69 to 85, 52 % on 86 to 110 and 23 % further out. On the page it is orange.
-- **Why a place gets mark 4.** The count does not fit the sheets beside it, or a jump was cut out next to it, or the layers leave the surface over a few nodes, or nobody read a place that lies close to another turn, or it is in one of the bigger areas of
+- **Why a place gets mark 4.** The count does not fit the sheets beside it, or a jump was cut out next to it, or the layers leave the surface over a few nodes, or a place that lies close to another turn was never read, or it is in one of the bigger areas of
   [zones.csv](zones.csv). There are five of these: right above the cut (planes 23,000 to 28,000 on turns 12 to 68, 29,000 to 44,000 on 69 to 90), planes 41,000 to 47,500 on turns 41 to 110, 47,500 to 52,000 on 41 to 55, and everything above 68,000 from turn 41 on.
 - **How good the marks are.** On the turns 1,680 of the steps that the team has counted by hand have both sheets above the cut (a second program counts these, it wants a full square of the mesh at both places, so it's 16 fewer than in the table below). Where one of the two places is marked 4, 265 of 303 are right (87 %), everywhere else 1,368 of 1,377 (99.3 %). That's 1,278 of 1,282 up to turn 85, and 90 of 95 on turns 86 to 144, where people have counted far less. Four of those five lie in one plane near 62,680. So most
   marked places are right too, and a mark says: count again here. I drew the areas of `zones.csv` after I had seen these steps, so the 99.3 % looks a bit better than it would on new ones. The nine wrong steps without a mark are in `known_places.csv`.

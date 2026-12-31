@@ -34,7 +34,7 @@ Each column is one page with its own mesh (tifxyz), ink and scan, in `PHercParis
 How I checked them (everything is in [checks/](checks/)):
 
 - **Against the edition.** For 13 of its 16 columns I already knew the place on the team's segments. All 13 are within 8 mm of my list.
-- **In a blind test.** Every column was shown twice, once at its edge and once moved by half a column. All 76 windows were told right, automatically and from the picture alone. Before that there were 3 misses in 80, and I cut −37 and −38 again. This tests the edges of the columns and not the sheets.
+- **In a blind test.** Every column was shown twice, once at its edge and once moved by half a column. All 76 windows were told right from the picture alone. Before that there were 3 misses in 80, and I cut −37 and −38 again. This tests the edges of the columns and not the sheets.
 
 ## What to take
 
